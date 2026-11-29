@@ -6,7 +6,7 @@ AIエージェントに、Macの電源・バッテリー・熱・蓋・スリー
 
 [English](README.md) · [変更履歴](CHANGELOG.md) · [配布準備](docs/releasing.md) · [MITライセンス](LICENSE)
 
-> **v0.2.0は2026年10月18日公開の最新版です。** MacReadyはCapsomniaを必要としない、単独利用可能なツールです。
+> **最新版はv0.2.1です。** MacReadyはCapsomniaを必要としない、単独利用可能なツールです。
 
 [MacReady.pkgをダウンロード](https://github.com/fuji-mak/MacReady/releases/latest/download/MacReady.pkg)
 
@@ -25,7 +25,7 @@ Capsomniaアプリ、実行時のsudo、常駐、外部通信は不要です。�
 
 ## インストール
 
-**macOS 13.5以降**が必要です。MacReady 0.2.0のパッケージはApple silicon／Intelの
+**macOS 13.5以降**が必要です。MacReady 0.2.1のパッケージはApple silicon／Intelの
 universal binaryです。
 
 [`MacReady.pkg`](https://github.com/fuji-mak/MacReady/releases/latest/download/MacReady.pkg)を開きます。
@@ -84,7 +84,7 @@ swift test
 SKIP_SIGNING=true ./scripts/build-pkg.sh
 ```
 
-パッケージスクリプトは標準で両アーキテクチャをビルドし、`dist/MacReady-0.2.0.pkg`、`dist/MacReady.pkg`、`dist/SHA256SUMS.txt`を生成します。署名・公証・公開前確認は[配布準備](docs/releasing.md)を参照してください。
+パッケージスクリプトは標準で両アーキテクチャをビルドし、`dist/MacReady-0.2.1.pkg`、`dist/MacReady.pkg`、`dist/SHA256SUMS.txt`を生成します。署名・公証・公開前確認は[配布準備](docs/releasing.md)を参照してください。
 
 `MacStateCore`ライブラリもこのリポジトリに含みます。Capsomniaはそのコピーを取り込んで状態読み取りを共有しますが、MacReadyの実行にはCapsomniaは必要ありません。[互換性](docs/compatibility.md)も参照してください。
 

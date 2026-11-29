@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-11-30
+
+- Fixed a run-loop reentrancy issue while waiting for `pmset` to read the current sleep settings.
+
 ## 0.2.0 — 2026-10-18
 
 - Added read-only CPU temperature through AppleSMC, without sudo or a background service.

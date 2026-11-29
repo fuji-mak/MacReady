@@ -6,7 +6,7 @@ MacReady is a small, read-only macOS CLI and agent Skill by [Taketo Fujimaki](ht
 
 [日本語](README.ja.md) · [Changelog](CHANGELOG.md) · [Release preparation](docs/releasing.md) · [MIT license](LICENSE)
 
-> **v0.2.0 — current public release, October 18, 2026.** MacReady is
+> **v0.2.1 — current public release.** MacReady is
 > independently usable and does not require Capsomnia.
 
 [Download MacReady.pkg](https://github.com/fuji-mak/MacReady/releases/latest/download/MacReady.pkg)
@@ -26,7 +26,7 @@ MacReady exits after each snapshot. It does not require Capsomnia, elevated priv
 
 ## Install
 
-Requires **macOS 13.5 or later**. MacReady 0.2.0 ships as a universal
+Requires **macOS 13.5 or later**. MacReady 0.2.1 ships as a universal
 Apple silicon / Intel package.
 
 Open the [MacReady.pkg](https://github.com/fuji-mak/MacReady/releases/latest/download/MacReady.pkg).
@@ -117,7 +117,7 @@ swift test
 SKIP_SIGNING=true ./scripts/build-pkg.sh
 ```
 
-The package script builds both architectures by default and writes `dist/MacReady-0.2.0.pkg`, `dist/MacReady.pkg`, and `dist/SHA256SUMS.txt`. See [release preparation](docs/releasing.md) for signing, notarization, and release verification.
+The package script builds both architectures by default and writes `dist/MacReady-0.2.1.pkg`, `dist/MacReady.pkg`, and `dist/SHA256SUMS.txt`. See [release preparation](docs/releasing.md) for signing, notarization, and release verification.
 
 This repository also provides the `MacStateCore` Swift library. Capsomnia uses a vendored copy of that library for shared state observations; MacReady's executable has no dependency on the app. See [compatibility](docs/compatibility.md).
 
